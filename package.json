@@ -1,0 +1,10 @@
+{
+  "name": "latihan-pair-review",
+  "version": "1.0.0",
+  "description": "Latihan pair review standarisasi coding",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "license": "MIT"
+}
